@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio | Nom Prénom</title>
+    <style>
+        /* Styles de base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body { .hero {
+            min-height: 100vh;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+    /* MODIFICATIONS ICI */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("sary/PXL_20240706_113937744.PORTRAIT~3.jpg");
+    background-size: contain;       /* L'image couvre tout l'espace */
+    background-position: center;  /* Centre l'image */
+    background-attachment: fixed; /* Optionnel : effet parallaxe au défilement */
+    
+    color: white;
+    margin-bottom: 2rem;
+}
+           font-size: 1.2rem;
+            color: #070707;
+            background-color: #f4f4f9;
+        }
+
+        /* Barre de Navigation */
+        nav {
+            background: #2c3e50;
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1100px;
+            margin: auto;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #3498db;
+        }
+
+        /* Sections */
+        section {
+            padding: 100px 2rem 50px; /* Padding haut pour compenser la nav fixe */
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .hero {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: white;
+            margin-bottom: 2rem;
+        }
+
+        h1 { font-size: 3rem; margin-bottom: 0.5rem; }
+        h2 { color: #2c3e50; border-bottom: 2px solid #3498db; display: inline-block; margin-bottom: 1.5rem; }
+
+        .card {
+            background: white ;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #2c3e50;
+            color: white;
+        }
+
+        
+        @media (max-width: 768px) {
+            .nav-container { flex-direction: column; }
+            nav ul { margin-top: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo">MON PORTFOLIO</div>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#experience">Objectifs Professionels</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#contact">Contact</a></li>
+           <li><a href="#loisirs">Loisirs</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="accueil" class="hero">
+        <h1>Bienvenue sur mon site</h1>
+        <p> Je suis Mickaël RAKOTOARISON</p>
+    </header>
+
+    <section id="experience">
+        <h2>Objectifs Professionels</h2>
+        <div class="card">
+            <h3>A présent</h3>
+            <p><em>Passionné par les nouvelles technologies, mon objectif est d'intégrer une équipe dynamique pour mettre à profit mes compétences techniques tout en continuant à apprendre. Je souhaite évoluer vers un poste de DEVELOPPEUR et contribuer à des projets innovants.</em></p>
+            <p> </p>
+        </div>
+        <div class="card">
+            <h3>Projet Professionels</h3>
+            <p><em>Etudiant en première année de license Informatique, je m'oriente vers une carrière de développeur web et logiciel avec un intéret particulier pour la cybersécurité et les techhnologies modernes. Mon ambition eest de continuer à apprendre, réaliser des projets concrets et évoluer vers un poste d'ingénieur informatique</em></p>
+            <p></p>
+        </div>
+    </section>
+
+    <section id="competences">
+        <h2>Compétences</h2>
+        <div class="card">
+            <ul>
+                <li><strong>Bureautique :</strong> Excel, Word, PowerPoint</li>
+                <li><strong>Capacités d'apprentissage:</strong> S'adapte vite aux nouveaux outiils</li>
+                <li><strong>Langue :</strong> Français  (courant)</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <div class="card">
+            <p>Email : rakmika072@gmail.com</p>
+            <p>WhatsApp : +261 38 90 686 74</p>
+            <p>Facebook : Mickaël Rakotoarison</p>
+        </div>
+    </section>
+
+    <section id="loisirs">
+        <h2>Loisirs</h2>
+        <div class="card">
+        <p>⚽Foot</p>
+        <p>🎮Gaming</p>
+    <p>📺TELEVISON</p>
+    </div>
+    </section>
+
+    <footer>
+        <p><img src="sary/téléchargement.png" alt="logo"></p>
+    </footer>
+
+</body>
+</html>
